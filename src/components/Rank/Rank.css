@@ -1,0 +1,15 @@
+.rank-section {
+    text-align: center;
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+}
+.rank-text {
+    color: white;
+}
+
+.number {
+    font-family: 'Red Hat Display Semi Bold';
+    color: white;
+}

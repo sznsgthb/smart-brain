@@ -1,0 +1,58 @@
+.image-form-div {
+    padding: 1rem;
+}
+
+.text {
+    color: var(--black);
+    margin-bottom: 0.5rem;
+}
+
+.bold {
+    font-size: 1.25rem;
+    font-family: 'Red Hat Display Semi Bold';
+}
+
+.image-field-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-form {
+    display: flex;
+    justify-content: center;
+    max-width: 700px;
+    width: 100%;  
+    border-radius: 0.5rem;
+    gap: 1rem;
+}
+
+.image-input {
+    font-family: 'Red Hat Display';
+    padding: 0.5rem;
+    width: 100%;
+    border: none;
+    border-radius: 0.2rem;
+}
+
+
+
+.detect-button {
+    font-family: 'Red Hat Display';
+    font-size: 1rem;
+    color: var(--black);
+    width: 30%;
+    padding: 0.5rem 1rem;
+    display: inline-block;
+    color: white;
+    background-color: #FBBC7B;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    border-radius: 0.2rem;
+    border: none;
+}
+
+.detect-button:hover {
+    transform: scale(1.05);
+}

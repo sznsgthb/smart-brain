@@ -1,0 +1,32 @@
+@media (min-width: 800px) {
+    .logo-image {
+        margin-top: 2rem;
+        max-width: 250px;
+        min-width: 200px;
+    }
+}
+
+@media (max-width: 799px) {
+    .logo-image {
+        max-width: 190px;
+        min-width: 130px;
+    }
+}
+
+.logo-image {
+    transform: scale(1);
+    transition: transform 1s ease; /* fase 1: langzaam vergroten */
+  }
+  
+  /* fase 1: hover -> snel opgroeien */
+  .logo-image.hovered {
+    transform: scale(1.05);
+    animation: pulse 1s infinite alternate;
+  }
+  
+  /* pulse keyframes */
+  @keyframes pulse {
+    0%   { transform: scale(1.05); }
+    50%  { transform: scale(1.10); }
+    100% { transform: scale(1.05); }
+  }

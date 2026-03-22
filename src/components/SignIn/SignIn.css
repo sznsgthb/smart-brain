@@ -1,0 +1,80 @@
+.block {
+    background-color: var(--glass);
+}
+
+/* SignIn.css */
+.signin-article {
+    background-color: var(--glass);
+    margin: 2rem auto;
+    width: 100%;
+    max-width: 400px;
+    border: solid 1px var(--glass);
+    border-radius: 8px;
+  }
+  
+  .signin-main {
+    padding: 2rem;
+    color: var(--black);
+  }
+  
+  .signin-measure {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .warning-message {
+    color: rgb(253, 0, 42);
+    margin-bottom: 1rem;
+  }
+  
+  .signin-fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .signin-legend {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+  }
+  
+  .signin-input-div {
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .signin-input {
+    padding: 0.5rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+.register-link,
+.signin-submit {
+    text-align: center;
+    margin-top: 1rem;
+}
+  
+.signin-button,
+.register-button {
+    font-family: 'Red Hat Display';
+    font-size: 1rem;
+    color: var(--black);
+    width: 30%;
+    padding: 0.5rem 1rem;
+    display: inline-block;
+    color: white;
+    background-color: #FBBC7B;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    border-radius: 0.2rem;
+    border: none;
+}
+
+.signin-button:hover,
+.register-button:hover {
+    transform: scale(1.05);
+}

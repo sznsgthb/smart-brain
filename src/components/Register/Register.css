@@ -1,0 +1,79 @@
+.form {
+    background: url(/background-block.png) center no-repeat;
+    background-size: cover;
+}
+
+/* Register.css */
+.register-article {
+    background-color: var(--glass);
+    margin: 2rem auto;
+    width: 100%;
+    max-width: 400px;
+    border: solid 1px var(--glass);
+    border-radius: 8px;
+  }
+  
+.register-main {
+    padding: 2rem;
+    color: var(--black);
+}
+
+.register-measure {
+    display: flex;
+    flex-direction: column;
+}
+
+.warning-message {
+    color: rgb(253, 0, 42);
+    margin-bottom: 1rem;
+}
+
+  
+.register-fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.register-legend {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.register-input-div {
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.register-input {
+    padding: 0.5rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.register-submit {
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.register-button {
+    font-family: 'Red Hat Display';
+    font-size: 1rem;
+    color: var(--black);
+    width: 30%;
+    padding: 0.5rem 1rem;
+    display: inline-block;
+    color: white;
+    background-color: #FBBC7B;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    border-radius: 0.2rem;
+    border: none;
+}
+
+.register-button:hover {
+    transform: scale(1.05);
+}
